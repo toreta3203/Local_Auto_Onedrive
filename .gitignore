@@ -1,0 +1,11 @@
+*.json
+!rules.example.json
+*.jsonl
+*.csv
+*.log
+*.bak
+.env*
+00_Inbox/
+98_Logs/
+99_미분류/
+*.local.ps1
