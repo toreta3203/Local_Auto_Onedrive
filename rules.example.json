@@ -1,0 +1,6 @@
+{
+  "CustomerRules": [{"Name":"예시기관","Keywords":["예시기관","EXM"]},{"Name":"샘플기업","Keywords":["샘플기업"]}],
+  "TechnologyRules": [{"Name":"Linux","Keywords":["Linux","RHEL"]},{"Name":"HPE","Keywords":["HPE","SUM"]}],
+  "MaintenanceRules": [{"Name":"MA","Keywords":["정기점검","정기 점검"]}],
+  "ProjectRules": [{"Customer":"예시기관","Name":"2026_서버교체","Keywords":["서버교체"]}]
+}
